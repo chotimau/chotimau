@@ -1,0 +1,100 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="620"
+     height="220"
+     viewBox="0 0 620 220">
+
+  <rect
+    width="620"
+    height="220"
+    rx="16"
+    fill="#FBF3EC"
+    stroke="#EAD3CC"
+    stroke-width="2"
+  />
+
+  <text
+    x="35"
+    y="55"
+    font-size="23"
+    font-weight="bold"
+    fill="#1E0B0C"
+    font-family="monospace">
+    Huffman-RLE
+  </text>
+
+  <text
+    x="35"
+    y="95"
+    font-size="15"
+    fill="#7A5E5A"
+    font-family="monospace">
+    File compression tool using Run-Length Encoding and Huffman Coding.
+  </text>
+
+  
+      <circle
+        cx="41"
+        cy="125"
+        r="6"
+        fill="#3572A5"
+      />
+
+      <text
+        x="57"
+        y="130"
+        font-size="14"
+        fill="#1E0B0C"
+        font-family="monospace">
+        Python
+      </text>
+    
+
+  
+      <g transform="translate(35 155)">
+        <rect
+          width="130"
+          height="28"
+          rx="8"
+          fill="#EAD3CC"
+        />
+
+        <text
+          x="10"
+          y="19"
+          font-size="12"
+          fill="#7A5E5A"
+          font-family="monospace">
+          Compression
+        </text>
+      </g>
+    
+      <g transform="translate(180 155)">
+        <rect
+          width="130"
+          height="28"
+          rx="8"
+          fill="#EAD3CC"
+        />
+
+        <text
+          x="10"
+          y="19"
+          font-size="12"
+          fill="#7A5E5A"
+          font-family="monospace">
+          Algorithms
+        </text>
+      </g>
+    
+
+  <text
+    x="35"
+    y="200"
+    font-size="12"
+    fill="#7A5E5A"
+    font-family="monospace">
+    https://github.com/chotimau/huffman-rle
+  </text>
+
+</svg>

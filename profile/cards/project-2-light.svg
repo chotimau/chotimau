@@ -1,0 +1,150 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="620"
+     height="220"
+     viewBox="0 0 620 220">
+
+  <rect
+    width="620"
+    height="220"
+    rx="16"
+    fill="#FBF3EC"
+    stroke="#EAD3CC"
+    stroke-width="2"
+  />
+
+  <text
+    x="35"
+    y="55"
+    font-size="23"
+    font-weight="bold"
+    fill="#1E0B0C"
+    font-family="monospace">
+    TradeHub
+  </text>
+
+  <text
+    x="35"
+    y="95"
+    font-size="15"
+    fill="#7A5E5A"
+    font-family="monospace">
+    A web-based platform for exchanging items through a barter system.
+  </text>
+
+  
+      <circle
+        cx="41"
+        cy="125"
+        r="6"
+        fill="#3572A5"
+      />
+
+      <text
+        x="57"
+        y="130"
+        font-size="14"
+        fill="#1E0B0C"
+        font-family="monospace">
+        Python
+      </text>
+    
+      <circle
+        cx="132"
+        cy="125"
+        r="6"
+        fill="#e34c26"
+      />
+
+      <text
+        x="148"
+        y="130"
+        font-size="14"
+        fill="#1E0B0C"
+        font-family="monospace">
+        HTML
+      </text>
+    
+      <circle
+        cx="206"
+        cy="125"
+        r="6"
+        fill="#563d7c"
+      />
+
+      <text
+        x="222"
+        y="130"
+        font-size="14"
+        fill="#1E0B0C"
+        font-family="monospace">
+        CSS
+      </text>
+    
+
+  
+      <g transform="translate(35 155)">
+        <rect
+          width="130"
+          height="28"
+          rx="8"
+          fill="#EAD3CC"
+        />
+
+        <text
+          x="10"
+          y="19"
+          font-size="12"
+          fill="#7A5E5A"
+          font-family="monospace">
+          Django
+        </text>
+      </g>
+    
+      <g transform="translate(180 155)">
+        <rect
+          width="130"
+          height="28"
+          rx="8"
+          fill="#EAD3CC"
+        />
+
+        <text
+          x="10"
+          y="19"
+          font-size="12"
+          fill="#7A5E5A"
+          font-family="monospace">
+          MySQL
+        </text>
+      </g>
+    
+      <g transform="translate(325 155)">
+        <rect
+          width="130"
+          height="28"
+          rx="8"
+          fill="#EAD3CC"
+        />
+
+        <text
+          x="10"
+          y="19"
+          font-size="12"
+          fill="#7A5E5A"
+          font-family="monospace">
+          Web Development
+        </text>
+      </g>
+    
+
+  <text
+    x="35"
+    y="200"
+    font-size="12"
+    fill="#7A5E5A"
+    font-family="monospace">
+    https://github.com/Syed-Abdul-Ali-Zaidi/Web-Based_TradeHub
+  </text>
+
+</svg>

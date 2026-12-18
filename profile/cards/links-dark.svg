@@ -1,0 +1,26 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1280"
+     height="80"
+     viewBox="0 0 1280 80">
+
+  <rect
+    width="1280"
+    height="80"
+    rx="20"
+    fill="#140A0B"
+    stroke="#2E1A1C"
+    stroke-width="2"
+  />
+
+  <text
+    x="40"
+    y="50"
+    font-size="26"
+    font-weight="bold"
+    fill="#FBF3EC"
+    font-family="monospace">
+    Find Me Online
+  </text>
+
+</svg>

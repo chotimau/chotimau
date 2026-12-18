@@ -1,0 +1,41 @@
+{
+  "username": "chotimau",
+  "name": "Faiz Alam",
+  "role": "Aspiring Software Developer & AI/ML Enthusiast",
+  "location": "Karachi, Pakistan",
+  "about": [
+    "Building: Innovative software solutions with a focus on AI and machine learning.",
+    "Learning: Advanced Python programming and machine learning techniques.",
+    "Completed: Several projects focusing on web development and interactive applications.",
+    "Started: Exploring code and surviving Computer Architecture"  ],
+  "stack": [
+    "Python",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Django",
+    "MySQL",
+    "Git"
+    ],
+"projects": [
+  {
+    "name": "Huffman-RLE",
+    "description": "File compression tool using Run-Length Encoding and Huffman Coding.",
+    "languages": ["Python"],
+    "link": "https://github.com/chotimau/huffman-rle",
+    "tags": ["Compression", "Algorithms"]
+  },
+  {
+    "name": "TradeHub",
+    "description": "A web-based platform for exchanging items through a barter system.",
+    "languages": ["Python", "HTML", "CSS"],
+    "link": "https://github.com/Syed-Abdul-Ali-Zaidi/Web-Based_TradeHub",
+    "tags": ["Django", "MySQL", "Web Development"]
+  }
+],
+  "links": {
+    "github": "https://github.com/chotimau",
+    "linkedin": "https://www.linkedin.com/in/faiz-alam-dev/",
+    "email": "faizalam45902@gmail.com"
+  }
+}

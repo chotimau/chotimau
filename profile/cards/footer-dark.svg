@@ -1,0 +1,89 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1280"
+     height="220"
+     viewBox="0 0 1280 220">
+
+  <style>
+    .progress {
+      stroke-dasharray: 900;
+      stroke-dashoffset: 900;
+      animation: load 4s ease-in-out infinite;
+    }
+
+    @keyframes load {
+      0% {
+        stroke-dashoffset: 900;
+      }
+
+      70%, 100% {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .progress {
+        animation: none;
+        stroke-dashoffset: 0;
+      }
+    }
+  </style>
+
+  <rect
+    width="1280"
+    height="220"
+    rx="20"
+    fill="#140A0B"
+    stroke="#2E1A1C"
+    stroke-width="2"
+  />
+
+  <text
+    x="40"
+    y="55"
+    font-size="20"
+    fill="#FBF3EC"
+    font-family="monospace">
+    $ git push origin main
+  </text>
+
+  <rect
+    x="40"
+    y="90"
+    width="900"
+    height="12"
+    rx="6"
+    fill="#2E1A1C"
+  />
+
+  <rect
+    x="40"
+    y="90"
+    width="900"
+    height="12"
+    rx="6"
+    fill="#A65F53"
+    stroke-dasharray="900"
+    stroke-dashoffset="900"
+    class="progress"
+  />
+
+  <text
+    x="40"
+    y="145"
+    font-size="17"
+    fill="#A98F8B"
+    font-family="monospace">
+    Everything up-to-date.
+  </text>
+
+  <text
+    x="40"
+    y="185"
+    font-size="13"
+    fill="#A98F8B"
+    font-family="monospace">
+    chotimau@github:~$
+  </text>
+
+</svg>

@@ -1,0 +1,35 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="260"
+     height="65"
+     viewBox="0 0 260 65">
+
+  <rect
+    width="260"
+    height="65"
+    rx="12"
+    fill="#FBF3EC"
+    stroke="#EAD3CC"
+    stroke-width="2"
+  />
+
+  <text
+    x="20"
+    y="26"
+    font-size="17"
+    font-weight="bold"
+    fill="#1E0B0C"
+    font-family="monospace">
+    GitHub
+  </text>
+
+  <text
+    x="20"
+    y="48"
+    font-size="11"
+    fill="#7A5E5A"
+    font-family="monospace">
+    Visit GitHub Profile
+  </text>
+
+</svg>

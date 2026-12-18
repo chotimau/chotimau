@@ -1,0 +1,232 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1280"
+     height="420"
+     viewBox="0 0 1280 420">
+
+  <style>
+    .commit {
+      opacity: 0;
+      animation: commitAppear 0.8s ease forwards;
+    }
+
+    @keyframes commitAppear {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .cursor {
+      animation: blink 1s step-end infinite;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .commit, .cursor {
+        animation: none;
+        opacity: 1;
+      }
+    }
+  </style>
+
+  <rect
+    width="1280"
+    height="420"
+    rx="20"
+    fill="#FBF3EC"
+    stroke="#EAD3CC"
+    stroke-width="2"
+  />
+
+  <text
+    x="40"
+    y="55"
+    font-size="26"
+    font-weight="bold"
+    fill="#1E0B0C"
+    font-family="monospace">
+    About Me
+  </text>
+
+  <text
+    x="40"
+    y="90"
+    font-size="15"
+    fill="#7A5E5A"
+    font-family="monospace">
+    $ git log --oneline --graph
+  </text>
+
+  <path
+    d="M 25 125 V 365"
+    stroke="#E1141A"
+    stroke-width="3"
+    fill="none"
+  />
+
+  <g transform="translate(0 115)">
+    
+    <g transform="translate(0 0)">
+        <g
+        class="commit"
+        style="animation-delay:0s">
+
+        <circle
+          cx="25"
+          cy="15"
+          r="7"
+          fill="#E1141A"
+        />
+
+        <text
+          x="50"
+          y="12"
+          font-size="13"
+          fill="#7A5E5A"
+          font-family="monospace">
+          001d70 (HEAD -> main)
+        </text>
+
+        <text
+          x="50"
+          y="38"
+          font-size="17"
+          fill="#1E0B0C"
+          font-family="monospace">
+          Building: Innovative software solutions with a focus on AI and machine learning.
+        </text>
+
+         </g>
+      </g>
+    
+    <g transform="translate(0 65)">
+        <g
+        class="commit"
+        style="animation-delay:0.8s">
+
+        <circle
+          cx="25"
+          cy="15"
+          r="7"
+          fill="#E1141A"
+        />
+
+        <text
+          x="50"
+          y="12"
+          font-size="13"
+          fill="#7A5E5A"
+          font-family="monospace">
+          001a44 
+        </text>
+
+        <text
+          x="50"
+          y="38"
+          font-size="17"
+          fill="#1E0B0C"
+          font-family="monospace">
+          Learning: Advanced Python programming and machine learning techniques.
+        </text>
+
+         </g>
+      </g>
+    
+    <g transform="translate(0 130)">
+        <g
+        class="commit"
+        style="animation-delay:1.6s">
+
+        <circle
+          cx="25"
+          cy="15"
+          r="7"
+          fill="#E1141A"
+        />
+
+        <text
+          x="50"
+          y="12"
+          font-size="13"
+          fill="#7A5E5A"
+          font-family="monospace">
+          002055 
+        </text>
+
+        <text
+          x="50"
+          y="38"
+          font-size="17"
+          fill="#1E0B0C"
+          font-family="monospace">
+          Completed: Several projects focusing on web development and interactive applications.
+        </text>
+
+         </g>
+      </g>
+    
+    <g transform="translate(0 195)">
+        <g
+        class="commit"
+        style="animation-delay:2.4000000000000004s">
+
+        <circle
+          cx="25"
+          cy="15"
+          r="7"
+          fill="#E1141A"
+        />
+
+        <text
+          x="50"
+          y="12"
+          font-size="13"
+          fill="#7A5E5A"
+          font-family="monospace">
+          001676 
+        </text>
+
+        <text
+          x="50"
+          y="38"
+          font-size="17"
+          fill="#1E0B0C"
+          font-family="monospace">
+          Started: Exploring code and surviving Computer Architecture
+        </text>
+
+         </g>
+      </g>
+    
+  </g>
+
+  <text
+    x="40"
+    y="395"
+    font-size="15"
+    fill="#7A5E5A"
+    font-family="monospace">
+    $ _
+  </text>
+
+  <rect
+    class="cursor"
+    x="68"
+    y="382"
+    width="9"
+    height="17"
+    fill="#E1141A"
+  />
+
+</svg>

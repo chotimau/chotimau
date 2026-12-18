@@ -1,0 +1,35 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1280"
+     height="120"
+     viewBox="0 0 1280 120">
+
+  <rect
+    width="1280"
+    height="120"
+    rx="20"
+    fill="#FBF3EC"
+    stroke="#EAD3CC"
+    stroke-width="2"
+  />
+
+  <text
+    x="40"
+    y="55"
+    font-size="27"
+    font-weight="bold"
+    fill="#1E0B0C"
+    font-family="monospace">
+    Featured Projects
+  </text>
+
+  <text
+    x="40"
+    y="85"
+    font-size="14"
+    fill="#7A5E5A"
+    font-family="monospace">
+    Things I've built and worked on
+  </text>
+
+</svg>
