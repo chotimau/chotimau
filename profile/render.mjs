@@ -1518,6 +1518,7 @@ ${picture("projects-heading", "Featured Projects")}
 `;
 
 // Generate project cards
+// Generate project cards
 const projects = (config.projects || []).slice(0, 4);
 
 for (let i = 0; i < projects.length; i += 2) {
@@ -1538,6 +1539,7 @@ ${picture(card, project.name || "Project")}
 
   readme += "</tr></table>\n";
 }
+// Generate individually clickable social buttons
 // Generate individually clickable social buttons
 readme += `
 ${picture("links", "Find Me Online")}
