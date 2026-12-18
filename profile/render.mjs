@@ -1517,68 +1517,70 @@ ${picture("projects-heading", "Featured Projects")}
 
 `;
 
-  // Generate project cards
-  const projects = (config.projects || []).slice(0, 4);
+// Generate project cards
+const projects = (config.projects || []).slice(0, 4);
 
-  for (let i = 0; i < projects.length; i += 2) {
-    readme += "<table><tr>";
+for (let i = 0; i < projects.length; i += 2) {
+  readme += "<table><tr>";
 
-    for (const project of projects.slice(i, i + 2)) {
-      const index = projects.indexOf(project) + 1;
-      const card = `project-${index}`;
+  for (const project of projects.slice(i, i + 2)) {
+    const index = projects.indexOf(project) + 1;
+    const card = `project-${index}`;
 
-      const img = picture(
-        card,
-        project.name || "Project"
-      );
-
-      readme += `
+    readme += `
 <td width="50%">
-${project.link ? `<a href="${escapeXml(project.link)}">` : ""}
-${img}
-${project.link ? "</a>" : ""}
+<a href="${escapeXml(project.link || "#")}">
+${picture(card, project.name || "Project")}
+</a>
 </td>
 `;
-    }
-
-    readme += "</tr></table>\n";
   }
 
-  // Generate individually clickable social buttons
-  readme += `
+  readme += "</tr></table>\n";
+}
+// Generate individually clickable social buttons
+readme += `
 ${picture("links", "Find Me Online")}
 
 <table width="100%">
 <tr>
 `;
 
-  const linkButtons = [
-    { name: "github", value: config.links.github },
-    { name: "linkedin", value: config.links.linkedin },
-    { name: "email", value: config.links.email }
-  ];
+const linkButtons = [
+  { name: "github", value: config.links.github },
+  { name: "linkedin", value: config.links.linkedin },
+  { name: "email", value: config.links.email }
+];
 
-  for (const link of linkButtons) {
-    if (!link.value || link.value.startsWith("[YOUR_")) {
-      continue;
-    }
+for (const link of linkButtons) {
+  if (!link.value || link.value.startsWith("[YOUR_")) {
+    continue;
+  }
 
-    let url = link.value;
+  let url = link.value;
 
-    if (link.name === "email" && !url.startsWith("mailto:")) {
-      url = `mailto:${url}`;
-    }
-
-    readme += `
-<td width="33%" align="center">
-<a href="${escapeXml(url)}">
-${picture(`link-${link.name}`, link.name)}
-</a>
-</td>
-`;
+  if (link.name === "email" && !url.startsWith("mailto:")) {
+    url = `mailto:${url}`;
   }
 
   readme += `
+<td width="33%" align="center">
+<a href="${escapeXml(url)}">
+<img
+src="./profile/cards/link-${link.name}-dark.svg#gh-dark-mode-only"
+alt="${link.name}"
+width="260">
+
+<img
+src="./profile/cards/link-${link.name}-light.svg#gh-light-mode-only"
+alt="${link.name}"
+width="260">
+</a>
+</td>
+`;
+}
+
+readme += `
 </tr>
 </table>
 
