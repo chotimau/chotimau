@@ -1479,20 +1479,19 @@ function generateFooter(themeName) {
 function generateReadme() {
   const username = escapeXml(config.username);
 
-  function picture(card, alt) {
+    function picture(card, alt) {
     return `
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="./profile/cards/${card}-dark.svg">
-
-  <img
-    src="./profile/cards/${card}-light.svg"
+    <img
+    src="./profile/cards/${card}-dark.svg#gh-dark-mode-only"
     alt="${alt}"
     style="width:100%; max-width:100%; height:auto; display:block;">
-</picture>
-`;
-  }
+
+    <img
+    src="./profile/cards/${card}-light.svg#gh-light-mode-only"
+    alt="${alt}"
+    style="width:100%; max-width:100%; height:auto; display:block;">
+    `;
+    }
 
   let readme = `
 ${picture("header", "GitHub Profile Header")}
