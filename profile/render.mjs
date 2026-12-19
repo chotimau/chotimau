@@ -1480,17 +1480,11 @@ function generateReadme() {
   const username = escapeXml(config.username);
 
     function picture(card, alt, width = "100%") {
-    return `
-    <img
-    src="./profile/cards/${card}-dark.svg#gh-dark-mode-only"
-    alt="${alt}"
-    style="width:${width}; max-width:100%; height:auto;">
-
-    <img
-    src="./profile/cards/${card}-light.svg#gh-light-mode-only"
-    alt="${alt}"
-    style="width:${width}; max-width:100%; height:auto;">
-    `;
+    return `<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/${card}-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/${card}-light.svg">
+    <img alt="${alt}" src="./profile/cards/${card}-light.svg" width="${width}">
+    </picture>`;
     }
 
   let readme = `
