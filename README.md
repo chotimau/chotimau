@@ -91,39 +91,33 @@ style="width:100%; max-width:100%; height:auto; display:block;">
 <table><tr>
 <td width="50%">
 <a href="https://github.com/chotimau/huffman-rle">
-<picture>
-<source
-media="(prefers-color-scheme: dark)"
-srcset="./profile/cards/project-1-dark.svg">
-
-<source
-media="(prefers-color-scheme: light)"
-srcset="./profile/cards/project-1-light.svg">
 
 <img
-src="./profile/cards/project-1-light.svg"
+src="./profile/cards/project-1-dark.svg#gh-dark-mode-only"
 alt="Huffman-RLE"
 style="width:100%; max-width:100%; height:auto; display:block;">
-</picture>
+
+<img
+src="./profile/cards/project-1-light.svg#gh-light-mode-only"
+alt="Huffman-RLE"
+style="width:100%; max-width:100%; height:auto; display:block;">
+
 </a>
 </td>
 
 <td width="50%">
 <a href="https://github.com/Syed-Abdul-Ali-Zaidi/Web-Based_TradeHub">
-<picture>
-<source
-media="(prefers-color-scheme: dark)"
-srcset="./profile/cards/project-2-dark.svg">
-
-<source
-media="(prefers-color-scheme: light)"
-srcset="./profile/cards/project-2-light.svg">
 
 <img
-src="./profile/cards/project-2-light.svg"
+src="./profile/cards/project-2-dark.svg#gh-dark-mode-only"
 alt="TradeHub"
 style="width:100%; max-width:100%; height:auto; display:block;">
-</picture>
+
+<img
+src="./profile/cards/project-2-light.svg#gh-light-mode-only"
+alt="TradeHub"
+style="width:100%; max-width:100%; height:auto; display:block;">
+
 </a>
 </td>
 </tr></table>
