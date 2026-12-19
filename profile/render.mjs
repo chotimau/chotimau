@@ -1484,12 +1484,12 @@ function generateReadme() {
     <img
     src="./profile/cards/${card}-dark.svg#gh-dark-mode-only"
     alt="${alt}"
-    style="width:${width}; max-width:100%; height:auto; display:block;">
+    style="width:${width}; max-width:100%; height:auto;">
 
     <img
     src="./profile/cards/${card}-light.svg#gh-light-mode-only"
     alt="${alt}"
-    style="width:${width}; max-width:100%; height:auto; display:block;">
+    style="width:${width}; max-width:100%; height:auto;">
     `;
     }
 
