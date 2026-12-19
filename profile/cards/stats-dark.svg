@@ -75,7 +75,7 @@
           font-weight="bold"
           fill="#FBF3EC"
           font-family="monospace">
-          28
+          32
         </text>
 
         <!-- Progress background -->
@@ -168,7 +168,7 @@
         <rect
           x="20"
           y="175"
-          width="37.5"
+          width="32.8125"
           height="12"
           rx="6"
           fill="#4A2926"
@@ -244,7 +244,7 @@
         <rect
           x="20"
           y="175"
-          width="25"
+          width="21.875"
           height="12"
           rx="6"
           fill="#75443D"
@@ -396,7 +396,7 @@
         <rect
           x="20"
           y="175"
-          width="12.5"
+          width="10.9375"
           height="12"
           rx="6"
           fill="#C98270"
