@@ -1479,17 +1479,17 @@ function generateFooter(themeName) {
 function generateReadme() {
   const username = escapeXml(config.username);
 
-    function picture(card, alt) {
+    function picture(card, alt, width = "100%") {
     return `
     <img
     src="./profile/cards/${card}-dark.svg#gh-dark-mode-only"
     alt="${alt}"
-    style="width:100%; max-width:100%; height:auto; display:block;">
+    style="width:${width}; max-width:100%; height:auto; display:block;">
 
     <img
     src="./profile/cards/${card}-light.svg#gh-light-mode-only"
     alt="${alt}"
-    style="width:100%; max-width:100%; height:auto; display:block;">
+    style="width:${width}; max-width:100%; height:auto; display:block;">
     `;
     }
 
@@ -1530,22 +1530,9 @@ for (let i = 0; i < projects.length; i += 2) {
 
     readme += `
 <td width="50%">
-<a href="${escapeXml(project.link || "#")}">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./profile/cards/${card}-dark.svg">
-
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="./profile/cards/${card}-light.svg">
-
-    <img
-      src="./profile/cards/${card}-light.svg"
-      alt="${escapeXml(project.name || "Project")}"
-      style="width:100%; max-width:100%; height:auto; display:block;">
-  </picture>
-</a>
+  <a href="${escapeXml(project.link || "#")}">
+    ${picture(card, escapeXml(project.name || "Project"))}
+  </a>
 </td>
 `;
   }
@@ -1578,19 +1565,11 @@ for (const link of linkButtons) {
     url = `mailto:${url}`;
   }
 
-  readme += `
+readme += `
 <td width="33%" align="center">
-<a href="${escapeXml(url)}">
-<img
-src="./profile/cards/link-${link.name}-dark.svg#gh-dark-mode-only"
-alt="${link.name}"
-width="260">
-
-<img
-src="./profile/cards/link-${link.name}-light.svg#gh-light-mode-only"
-alt="${link.name}"
-width="260">
-</a>
+  <a href="${escapeXml(url)}">
+    ${picture(`link-${link.name}`, link.name, "260px")}
+  </a>
 </td>
 `;
 }

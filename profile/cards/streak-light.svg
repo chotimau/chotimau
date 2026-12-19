@@ -29,7 +29,7 @@
     font-size="14"
     fill="#7A5E5A"
     font-family="monospace">
-    28 contributions
+    27 contributions
   </text>
 
   <!-- Contribution calendar -->
@@ -3334,7 +3334,7 @@
           width="13"
           height="13"
           rx="3"
-          fill="#F7C6BF"
+          fill="#EAD3CC"
         />
       
         <rect
@@ -3364,15 +3364,6 @@
           fill="#EAD3CC"
         />
       
-        <rect
-          x="1043"
-          y="229"
-          width="13"
-          height="13"
-          rx="3"
-          fill="#F7C6BF"
-        />
-      
 
   <!-- Statistics -->
   <g transform="translate(55 275)">
@@ -3384,7 +3375,7 @@
       font-weight="bold"
       fill="#1E0B0C"
       font-family="monospace">
-      1
+      0
     </text>
 
     <text

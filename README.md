@@ -145,43 +145,49 @@ style="width:100%; max-width:100%; height:auto; display:block;">
 
 <td width="33%" align="center">
 <a href="https://github.com/chotimau">
+
 <img
 src="./profile/cards/link-github-dark.svg#gh-dark-mode-only"
 alt="github"
-width="260">
+style="width:260px; max-width:100%; height:auto; display:block;">
 
 <img
 src="./profile/cards/link-github-light.svg#gh-light-mode-only"
 alt="github"
-width="260">
+style="width:260px; max-width:100%; height:auto; display:block;">
+
 </a>
 </td>
 
 <td width="33%" align="center">
 <a href="https://www.linkedin.com/in/faiz-alam-dev/">
+
 <img
 src="./profile/cards/link-linkedin-dark.svg#gh-dark-mode-only"
 alt="linkedin"
-width="260">
+style="width:260px; max-width:100%; height:auto; display:block;">
 
 <img
 src="./profile/cards/link-linkedin-light.svg#gh-light-mode-only"
 alt="linkedin"
-width="260">
+style="width:260px; max-width:100%; height:auto; display:block;">
+
 </a>
 </td>
 
 <td width="33%" align="center">
 <a href="mailto:faizalam45902@gmail.com">
+
 <img
 src="./profile/cards/link-email-dark.svg#gh-dark-mode-only"
 alt="email"
-width="260">
+style="width:260px; max-width:100%; height:auto; display:block;">
 
 <img
 src="./profile/cards/link-email-light.svg#gh-light-mode-only"
 alt="email"
-width="260">
+style="width:260px; max-width:100%; height:auto; display:block;">
+
 </a>
 </td>
 
