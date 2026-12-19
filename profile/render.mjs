@@ -1531,17 +1531,20 @@ for (let i = 0; i < projects.length; i += 2) {
     readme += `
 <td width="50%">
 <a href="${escapeXml(project.link || "#")}">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="./profile/cards/${card}-dark.svg">
 
-<img
-src="./profile/cards/${card}-dark.svg#gh-dark-mode-only"
-alt="${escapeXml(project.name || "Project")}"
-style="width:100%; max-width:100%; height:auto; display:block;">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="./profile/cards/${card}-light.svg">
 
-<img
-src="./profile/cards/${card}-light.svg#gh-light-mode-only"
-alt="${escapeXml(project.name || "Project")}"
-style="width:100%; max-width:100%; height:auto; display:block;">
-
+    <img
+      src="./profile/cards/${card}-light.svg"
+      alt="${escapeXml(project.name || "Project")}"
+      style="width:100%; max-width:100%; height:auto; display:block;">
+  </picture>
 </a>
 </td>
 `;
