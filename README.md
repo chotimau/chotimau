@@ -95,12 +95,12 @@ style="width:100%; max-width:100%; height:auto; display:block;">
 <img
 src="./profile/cards/project-1-dark.svg#gh-dark-mode-only"
 alt="Huffman-RLE"
-width="100%">
+style="width:100%; max-width:100%; height:auto; display:block;">
 
 <img
 src="./profile/cards/project-1-light.svg#gh-light-mode-only"
 alt="Huffman-RLE"
-width="100%">
+style="width:100%; max-width:100%; height:auto; display:block;">
 
 </a>
 </td>
@@ -111,12 +111,12 @@ width="100%">
 <img
 src="./profile/cards/project-2-dark.svg#gh-dark-mode-only"
 alt="TradeHub"
-width="100%">
+style="width:100%; max-width:100%; height:auto; display:block;">
 
 <img
 src="./profile/cards/project-2-light.svg#gh-light-mode-only"
 alt="TradeHub"
-width="100%">
+style="width:100%; max-width:100%; height:auto; display:block;">
 
 </a>
 </td>

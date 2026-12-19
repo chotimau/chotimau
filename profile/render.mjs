@@ -1535,12 +1535,12 @@ for (let i = 0; i < projects.length; i += 2) {
 <img
 src="./profile/cards/${card}-dark.svg#gh-dark-mode-only"
 alt="${escapeXml(project.name || "Project")}"
-width="100%">
+style="width:100%; max-width:100%; height:auto; display:block;">
 
 <img
 src="./profile/cards/${card}-light.svg#gh-light-mode-only"
 alt="${escapeXml(project.name || "Project")}"
-width="100%">
+style="width:100%; max-width:100%; height:auto; display:block;">
 
 </a>
 </td>
