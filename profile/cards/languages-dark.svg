@@ -480,7 +480,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -489,7 +489,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -498,7 +498,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -507,7 +507,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -516,7 +516,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -525,7 +525,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -534,7 +534,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -543,7 +543,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -552,7 +552,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -561,7 +561,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -570,7 +570,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -579,7 +579,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -588,7 +588,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -597,7 +597,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -606,7 +606,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -615,7 +615,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -624,7 +624,7 @@
         width="18"
         height="18"
         rx="3"
-        fill="#4A2926"
+        fill="#241514"
       />
     
       <rect
@@ -941,7 +941,7 @@
           font-size="16"
           fill="#FBF3EC"
           font-family="monospace">
-          JavaScript
+          Python
         </text>
 
         <text
@@ -950,7 +950,7 @@
           font-size="16"
           fill="#A98F8B"
           font-family="monospace">
-          50.0%
+          66.7%
         </text>
 
       </g>
@@ -970,7 +970,7 @@
           font-size="16"
           fill="#FBF3EC"
           font-family="monospace">
-          Python
+          JavaScript
         </text>
 
         <text
@@ -979,7 +979,7 @@
           font-size="16"
           fill="#A98F8B"
           font-family="monospace">
-          50.0%
+          33.3%
         </text>
 
       </g>

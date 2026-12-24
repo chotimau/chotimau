@@ -6173,13 +6173,23 @@
           width="11"
           height="11"
           rx="2"
-          fill="#F1E2DD"
+          fill="#F08A80"
           opacity="0.35"
         />
       
         <rect
           x="615"
           y="45"
+          width="11"
+          height="11"
+          rx="2"
+          fill="#F08A80"
+          opacity="0.35"
+        />
+      
+        <rect
+          x="615"
+          y="60"
           width="11"
           height="11"
           rx="2"
