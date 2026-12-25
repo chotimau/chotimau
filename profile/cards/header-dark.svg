@@ -6197,6 +6197,16 @@
           opacity="0.35"
         />
       
+        <rect
+          x="615"
+          y="75"
+          width="11"
+          height="11"
+          rx="2"
+          fill="#241514"
+          opacity="0.35"
+        />
+      
   </g>
 
   <!-- Pixel name -->

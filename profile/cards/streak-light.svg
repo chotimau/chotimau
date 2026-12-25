@@ -3355,6 +3355,15 @@
           fill="#EAD3CC"
         />
       
+        <rect
+          x="1043"
+          y="210"
+          width="13"
+          height="13"
+          rx="3"
+          fill="#EAD3CC"
+        />
+      
 
   <!-- Statistics -->
   <g transform="translate(55 275)">
@@ -3366,7 +3375,7 @@
       font-weight="bold"
       fill="#1E0B0C"
       font-family="monospace">
-      2
+      0
     </text>
 
     <text
