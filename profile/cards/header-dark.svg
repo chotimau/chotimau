@@ -6103,7 +6103,7 @@
           width="11"
           height="11"
           rx="2"
-          fill="#A65F53"
+          fill="#241514"
           opacity="0.35"
         />
       
@@ -6113,7 +6113,7 @@
           width="11"
           height="11"
           rx="2"
-          fill="#A65F53"
+          fill="#241514"
           opacity="0.35"
         />
       
@@ -6160,6 +6160,16 @@
         <rect
           x="615"
           y="15"
+          width="11"
+          height="11"
+          rx="2"
+          fill="#241514"
+          opacity="0.35"
+        />
+      
+        <rect
+          x="615"
+          y="30"
           width="11"
           height="11"
           rx="2"
