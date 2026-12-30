@@ -3337,6 +3337,15 @@
           fill="#EAD3CC"
         />
       
+        <rect
+          x="1043"
+          y="172"
+          width="13"
+          height="13"
+          rx="3"
+          fill="#EAD3CC"
+        />
+      
 
   <!-- Statistics -->
   <g transform="translate(55 275)">
