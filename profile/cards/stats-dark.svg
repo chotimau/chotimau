@@ -75,7 +75,7 @@
           font-weight="bold"
           fill="#FBF3EC"
           font-family="monospace">
-          47
+          55
         </text>
 
         <!-- Progress background -->
@@ -151,7 +151,7 @@
           font-weight="bold"
           fill="#FBF3EC"
           font-family="monospace">
-          6
+          8
         </text>
 
         <!-- Progress background -->
@@ -168,7 +168,7 @@
         <rect
           x="20"
           y="175"
-          width="22.340425531914892"
+          width="25.454545454545453"
           height="12"
           rx="6"
           fill="#4A2926"
@@ -244,7 +244,7 @@
         <rect
           x="20"
           y="175"
-          width="14.893617021276595"
+          width="12.727272727272727"
           height="12"
           rx="6"
           fill="#75443D"
@@ -396,7 +396,7 @@
         <rect
           x="20"
           y="175"
-          width="11.170212765957446"
+          width="9.545454545454545"
           height="12"
           rx="6"
           fill="#C98270"
